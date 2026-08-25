@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Weather-Report-Project/static/css/main.e6c13ad2.css",
+    "main.js": "/Weather-Report-Project/static/js/main.3f5f624f.js",
+    "static/js/453.4bba39a9.chunk.js": "/Weather-Report-Project/static/js/453.4bba39a9.chunk.js",
+    "index.html": "/Weather-Report-Project/index.html",
+    "main.e6c13ad2.css.map": "/Weather-Report-Project/static/css/main.e6c13ad2.css.map",
+    "main.3f5f624f.js.map": "/Weather-Report-Project/static/js/main.3f5f624f.js.map",
+    "453.4bba39a9.chunk.js.map": "/Weather-Report-Project/static/js/453.4bba39a9.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.3f5f624f.js"
+  ]
+}
